@@ -3,7 +3,7 @@
   "sdk": "^1.5.0",
   "id": "analog",
   "name": "Analog FPV",
-  "version": "0.9.0",
+  "version": "0.10.0",
   "summary": "Analog 5.8 GHz video, received by the goggles' own radio.",
   "description": "Analog video via the goggles' own O4 radio, no receiver module. Combines all four antennas (maximum-ratio combining) for a steadier picture on weak links. Band search lists active channels. Adds ANALOG to the Select Aircraft menu. Stable on Goggles 3 (firmware 01.00.1600), new on Goggles N3 (01.00.0900).",
   "images": [
@@ -46,7 +46,7 @@
     "zv300": "1.0.900"
   },
   "default": false,
-  "maturity": "stable",
+  "maturity": "beta",
   "capabilities": [
     "restarts the goggles' O4 radio with a small receive program in its RAM while analog is on, and with DJI's firmware afterwards",
     "switches off the goggles' 2.4 GHz link to DJI's remotes while analog is on (Goggles 3)",
